@@ -1,0 +1,39 @@
+# Javascript dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+
+# Local backups
+backups/
+
+# Logs
+*.Log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
